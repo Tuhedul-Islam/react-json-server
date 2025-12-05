@@ -6,6 +6,6 @@ This template provides a minimal setup to get React working in Vite with HMR and
 
 ```jsx
 - `npm i json-server`
-- `npx json-server --port 3001 --watch database/db.json`
-- `npx json-server -p 3001 -w database/db.json`
+- `npx json-server --port 8000 --watch database/db.json`
+- `npx json-server -p 8000 -w database/db.json`
 ```
